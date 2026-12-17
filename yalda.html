@@ -558,7 +558,7 @@ function niyatModal(){
 /* ================= صفحه‌ها ================= */
 const app = $('#app');
 const DEMO = [
-  ['سالی پر از خنده و آرامش', 'heart', 'مریم'], ['یه سفر خیلی خوشگل', 'butterfly', 'سارا'], ['سلامتی و کنار هم بودن', 'pomegranate', 'ناشناس'],
+  ['سالی پر از خنده و آرامش', 'heart', 'مریم'], ['یه سفر خیلی خوشگل', 'butterfly', 'نفس'], ['سلامتی و کنار هم بودن', 'pomegranate', 'ناشناس'],
   ['نمره‌های عالی و دوستای خوب', 'star', 'ریحانه'], ['هر شبمون مثل یلدا گرم باشه', 'moon', 'علی'], ['یه عالمه هندوانه‌ی شیرین', 'watermelon', 'آرمین'],
   ['دلی آروم و شاد', 'flower', 'رها'], ['همه‌ی آرزوهات برآورده بشه', 'gem', 'نگار'], ['قصه‌های قشنگ و شب‌های بلند', 'moon', 'یلدا'],
   ['یه سال پر از اتفاق‌های خوب', 'heart', 'پریسا'], ['دوستای مهربون همیشه کنارت', 'flower', 'ناشناس'], ['موفقیت و شادی', 'star', 'هلیا'],
@@ -638,7 +638,7 @@ function startWish(){
   n.innerHTML = `<h3>آرزوی تو برای ${esc(view.tree.ownerName)}</h3><p style="color:var(--mut);margin:0 0 12px;font-size:.9rem">یه تزیین انتخاب کن و آرزوت رو بنویس.</p>
     <form novalidate>
       <div class="types">${TYPES.map((t, i) => `<div><input type="radio" name="type" id="t-${t.k}" value="${t.k}" ${i === 0 ? 'checked' : ''}><label for="t-${t.k}">${ornIcon(t.k, 34)}${t.n}</label></div>`).join('')}</div>
-      <div class="field"><label for="w-name">اسم تو (روی انار دیده می‌شه)</label><div class="ctl">${ic('user')}<input id="w-name" name="name" maxlength="20" placeholder="مثلاً سارا" value="${esc(store.get('yalda_name', ''))}"></div></div>
+      <div class="field"><label for="w-name">اسم تو (روی انار دیده می‌شه)</label><div class="ctl">${ic('user')}<input id="w-name" name="name" maxlength="20" placeholder="مثلاً نفس" value="${esc(store.get('yalda_name', ''))}"></div></div>
       <div class="field"><label for="w-text">آرزوی تو</label><textarea id="w-text" maxlength="${CONFIG.MAX_LEN}" placeholder="مثلاً: امسال همه‌ی دلخوشی‌هات بزرگ‌تر بشن…"></textarea></div>
       <div class="row"><button type="button" class="btn ghost sm" id="sug">${ic('spark', 15)}یه پیشنهاد بده</button><span id="cnt">${faNum(0)} / ${faNum(CONFIG.MAX_LEN)}</span></div>
       <label class="sw row"><input type="checkbox" name="anon"><span>اسمم نمایش داده نشه (ناشناس)</span></label>
